@@ -21,7 +21,7 @@
         "name": "MCP Registry Pulse",
         "url": "https://tateprograms.com/mcp-registry-pulse.html",
         "description": "Aggregate launch-readiness signals from public MCP Registry metadata and linked public GitHub repositories.",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-02",
         "license": "https://opensource.org/license/mit",
         "creator": {
           "@type": "Organization",
@@ -62,7 +62,7 @@
       <div class="shell-pathline">
         <span>tate@programs</span>
         <strong>~/notes/mcp-registry-pulse</strong>
-        <em>2026-12-01</em>
+        <em>2026-12-02</em>
       </div>
 
       <section class="console-hero console-page-hero">
@@ -81,7 +81,7 @@
           <dl class="console-ledger">
             <div>
               <dt>generated</dt>
-              <dd>2026-12-01</dd>
+              <dd>2026-12-02</dd>
             </div>
             <div>
               <dt>registry rows</dt>
@@ -89,7 +89,7 @@
             </div>
             <div>
               <dt>latest servers</dt>
-              <dd>186</dd>
+              <dd>185</dd>
             </div>
           </dl>
         </div>
@@ -98,7 +98,7 @@
           <div class="terminal-topline">pulse run</div>
           <pre><code>$ node scripts/render-mcp-registry-pulse.mjs
 registry entries: 300
-latest servers:   186
+latest servers:   185
 github repos:     39
 readme sampled:   30
 output:           mcp-registry-pulse.html
@@ -114,7 +114,7 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">latest servers</p>
-            <strong>186</strong>
+            <strong>185</strong>
             <p>Official registry entries marked latest in the fetched window.</p>
           </article>
           <article class="console-card pulse-metric">
@@ -124,7 +124,7 @@ data:             mcp-registry-pulse.json</code></pre>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">website visible</p>
-            <strong>172 (92%)</strong>
+            <strong>171 (92%)</strong>
             <p>Website URL visible in registry metadata, GitHub homepage, or README.</p>
           </article>
           <article class="console-card pulse-metric">
@@ -139,7 +139,7 @@ data:             mcp-registry-pulse.json</code></pre>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">remote path</p>
-            <strong>179 (96%)</strong>
+            <strong>178 (96%)</strong>
             <p>Listings with hosted remote server metadata.</p>
           </article>
         </div>
@@ -197,35 +197,35 @@ data:             mcp-registry-pulse.json</code></pre>
           <div class="pulse-bar-row">
             <div>
               <strong>Short registry descriptions</strong>
-              <span>48 / 186 - harder to understand quickly</span>
+              <span>48 / 185 - harder to understand quickly</span>
             </div>
             <i class="pulse-width-25"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Missing human-readable title</strong>
-              <span>34 / 186 - namespace carries the listing</span>
+              <span>34 / 185 - namespace carries the listing</span>
             </div>
             <i class="pulse-width-20"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Remote-only with no package path</strong>
-              <span>174 / 186 - hosted flow must explain trust and auth clearly</span>
+              <span>173 / 185 - hosted flow must explain trust and auth clearly</span>
             </div>
             <i class="pulse-width-95"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes copyable mcpServers config</strong>
-              <span>17 / 30 - among readable GitHub READMEs</span>
+              <span>16 / 30 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-55"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions install or client command</strong>
-              <span>23 / 30 - among readable GitHub READMEs</span>
+              <span>22 / 30 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-75"></i>
           </div>
@@ -491,15 +491,16 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="aero.events/events events.aero find aviation events: airshows, fly-ins, workshops and club meets. public and read-only. remote attach a public repository expand the registry description clarify remote auth and trust boundary refresh stale registry metadata">
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.adaptionlabs/adaption adaption import, adapt and evaluate datasets, invent new ones, and run autoscientist training on adaption. adaptionlabs/adaption-api-docs remote secrets credentials tokens headers clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
             <p class="card-command">score 65/100 · remote</p>
-            <h3>Events.Aero</h3>
-            <p>Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.</p>
+            <h3>Adaption</h3>
+            <p>Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption.</p>
             <ul>
-              <li>Attach a public repository</li><li>Expand the registry description</li><li>Clarify remote auth and trust boundary</li><li>Refresh stale registry metadata</li>
+              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Add copyable mcpServers config</li>
             </ul>
             <div class="pulse-sample-links">
-              <a href="https://events.aero" target="_blank" rel="noreferrer">source</a>
+              <a href="https://docs.adaptionlabs.ai/tools/mcp" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/adaptionlabs/adaption-api-docs" target="_blank" rel="noreferrer">repo</a>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
