@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
   "latestServersAnalyzed": 184,
@@ -24,7 +24,7 @@
     "noInstallPath": 172,
     "websiteVisible": 171,
     "missingTitle": 33,
-    "shortDescription": 49,
+    "shortDescription": 50,
     "recent45": 126,
     "orgOwned": 19,
     "issuesEnabled": 29,
