@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
-  "latestServersAnalyzed": 185,
-  "githubReposDetected": 40,
+  "latestServersAnalyzed": 186,
+  "githubReposDetected": 39,
   "readmesSampled": 33,
   "method": [
     "Fetched public MCP Registry entries.",
@@ -13,25 +13,25 @@
     "Reported aggregate launch-readiness signals only."
   ],
   "totals": {
-    "latestTotal": 185,
-    "repos": 40,
+    "latestTotal": 186,
+    "repos": 39,
     "readableRepos": 33,
     "packageCount": 11,
-    "remoteCount": 178,
+    "remoteCount": 179,
     "packageOnly": 7,
-    "remoteOnly": 174,
+    "remoteOnly": 175,
     "both": 4,
-    "noInstallPath": 174,
-    "websiteVisible": 173,
+    "noInstallPath": 175,
+    "websiteVisible": 174,
     "missingTitle": 33,
     "shortDescription": 49,
-    "recent45": 128,
+    "recent45": 129,
     "orgOwned": 20,
     "issuesEnabled": 29,
     "archived": 0,
     "mcpServers": 17,
     "install": 26,
-    "serverJson": 6,
+    "serverJson": 7,
     "safety": 28,
     "stdioPackageCount": 11,
     "stdioPackageReadable": 7,
@@ -399,28 +399,6 @@
       ]
     },
     {
-      "name": "ai.agentgates/mcp",
-      "title": "Agentgates Wallet",
-      "description": "An agent wallet over MCP: balances, and sends, swaps and earn moves its owner approves.",
-      "publicProofScore": 63,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-11-16T19:34:09.473134Z",
-      "repo": "agentgates-ai/agentgates",
-      "websiteUrl": "https://agentgates.ai",
-      "primaryUrl": "https://agentgates.ai",
-      "topGaps": [
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Add smoke-test or tool-list proof",
-        "Add copyable mcpServers config",
-        "Reference server.json metadata alignment"
-      ]
-    },
-    {
       "name": "ai.adaptionlabs/adaption",
       "title": "Adaption",
       "description": "Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption.",
@@ -439,6 +417,28 @@
         "Add install or client command",
         "Add smoke-test or tool-list proof",
         "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "academy.apexai/apex-ai-academy",
+      "title": "Apex AI Academy",
+      "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": true,
+      "updatedAt": "2026-10-17T03:25:05.205722Z",
+      "repo": "ApexAI-Academy/sample-agents",
+      "websiteUrl": "https://apexai.academy/developers/",
+      "primaryUrl": "https://apexai.academy/developers/",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Refresh stale registry metadata",
         "Reference server.json metadata alignment"
       ]
     }
