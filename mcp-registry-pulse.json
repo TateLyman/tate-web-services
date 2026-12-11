@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
-  "latestServersAnalyzed": 186,
-  "githubReposDetected": 39,
-  "readmesSampled": 33,
+  "latestServersAnalyzed": 187,
+  "githubReposDetected": 40,
+  "readmesSampled": 35,
   "method": [
     "Fetched public MCP Registry entries.",
     "Kept entries marked latest by official registry metadata.",
@@ -13,32 +13,32 @@
     "Reported aggregate launch-readiness signals only."
   ],
   "totals": {
-    "latestTotal": 186,
-    "repos": 39,
-    "readableRepos": 33,
+    "latestTotal": 187,
+    "repos": 40,
+    "readableRepos": 35,
     "packageCount": 11,
-    "remoteCount": 179,
+    "remoteCount": 180,
     "packageOnly": 7,
-    "remoteOnly": 175,
+    "remoteOnly": 176,
     "both": 4,
-    "noInstallPath": 175,
-    "websiteVisible": 174,
+    "noInstallPath": 176,
+    "websiteVisible": 175,
     "missingTitle": 33,
-    "shortDescription": 49,
-    "recent45": 129,
+    "shortDescription": 48,
+    "recent45": 132,
     "orgOwned": 20,
     "issuesEnabled": 29,
     "archived": 0,
-    "mcpServers": 17,
-    "install": 26,
-    "serverJson": 7,
-    "safety": 28,
+    "mcpServers": 20,
+    "install": 28,
+    "serverJson": 8,
+    "safety": 30,
     "stdioPackageCount": 11,
     "stdioPackageReadable": 7,
     "stdioBoundaryDocs": 2,
     "secretPackageConfig": 3,
-    "secretRemoteHeaders": 19,
-    "glama": 8,
+    "secretRemoteHeaders": 17,
+    "glama": 9,
     "smoke": 4
   },
   "sampleServers": [
@@ -377,28 +377,6 @@
       ]
     },
     {
-      "name": "ai.agentgates/compute",
-      "title": "Agentgates Compute",
-      "description": "Confidential computers for AI swarms: sealed VMs (Intel TDX) by the hour, USDC over x402.",
-      "publicProofScore": 63,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-11-05T22:38:47.26369Z",
-      "repo": "agentgates-ai/agentgates",
-      "websiteUrl": "https://agentgates.ai",
-      "primaryUrl": "https://agentgates.ai",
-      "topGaps": [
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Add smoke-test or tool-list proof",
-        "Add copyable mcpServers config",
-        "Reference server.json metadata alignment"
-      ]
-    },
-    {
       "name": "ai.adaptionlabs/adaption",
       "title": "Adaption",
       "description": "Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption.",
@@ -440,6 +418,27 @@
         "Add install or client command",
         "Refresh stale registry metadata",
         "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "aero.events/events",
+      "title": "Events.Aero",
+      "description": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-10-09T21:06:19.122059Z",
+      "repo": null,
+      "websiteUrl": "https://events.aero",
+      "primaryUrl": "https://events.aero",
+      "topGaps": [
+        "Attach a public repository",
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Refresh stale registry metadata"
       ]
     }
   ]
