@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
   "latestServersAnalyzed": 165,
   "githubReposDetected": 39,
-  "readmesSampled": 8,
+  "readmesSampled": 35,
   "method": [
     "Fetched public MCP Registry entries.",
     "Kept entries marked latest by official registry metadata.",
@@ -15,31 +15,31 @@
   "totals": {
     "latestTotal": 165,
     "repos": 39,
-    "readableRepos": 8,
+    "readableRepos": 35,
     "packageCount": 12,
     "remoteCount": 157,
     "packageOnly": 8,
     "remoteOnly": 153,
     "both": 4,
     "noInstallPath": 153,
-    "websiteVisible": 150,
+    "websiteVisible": 154,
     "missingTitle": 17,
     "shortDescription": 55,
-    "recent45": 103,
-    "orgOwned": 6,
-    "issuesEnabled": 8,
+    "recent45": 102,
+    "orgOwned": 22,
+    "issuesEnabled": 31,
     "archived": 0,
-    "mcpServers": 4,
-    "install": 5,
-    "serverJson": 2,
-    "safety": 7,
+    "mcpServers": 20,
+    "install": 27,
+    "serverJson": 9,
+    "safety": 31,
     "stdioPackageCount": 12,
-    "stdioPackageReadable": 1,
-    "stdioBoundaryDocs": 0,
+    "stdioPackageReadable": 8,
+    "stdioBoundaryDocs": 3,
     "secretPackageConfig": 3,
     "secretRemoteHeaders": 19,
-    "glama": 4,
-    "smoke": 2
+    "glama": 11,
+    "smoke": 5
   },
   "sampleServers": [
     {
@@ -84,6 +84,74 @@
         "Make README proof available",
         "Expose a product or docs website",
         "Clarify remote auth and trust boundary"
+      ]
+    },
+    {
+      "name": "agency.ottobot/business-contact-finder",
+      "title": "Business Contact Finder",
+      "description": "Check how to contact a business website, and whether that contact path actually works.",
+      "publicProofScore": 54,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-09-07T21:23:32.359958Z",
+      "repo": "modelcontextprotocol/registry",
+      "websiteUrl": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+      "primaryUrl": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add smoke-test or tool-list proof",
+        "Document permissions and safety notes",
+        "Add copyable mcpServers config"
+      ]
+    },
+    {
+      "name": "agency.ottobot/contractor-license-changes",
+      "title": "Contractor Licence Changes",
+      "description": "Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.",
+      "publicProofScore": 54,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-09-07T23:30:00.319394Z",
+      "repo": "modelcontextprotocol/registry",
+      "websiteUrl": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+      "primaryUrl": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add smoke-test or tool-list proof",
+        "Document permissions and safety notes",
+        "Add copyable mcpServers config"
+      ]
+    },
+    {
+      "name": "ai.adeu/adeu",
+      "title": "",
+      "description": "Automated DOCX Redlining Engine",
+      "publicProofScore": 55,
+      "installPath": "package",
+      "packageTransports": [
+        "stdio"
+      ],
+      "hasStdioPackage": true,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-05-16T13:54:48.18266Z",
+      "repo": "dealfluence/adeu",
+      "websiteUrl": "https://adeu.ai",
+      "primaryUrl": "https://adeu.ai",
+      "topGaps": [
+        "Add a human-readable title",
+        "Expand the registry description",
+        "Add smoke-test or tool-list proof",
+        "Explain STDIO command boundary",
+        "Refresh stale registry metadata"
       ]
     },
     {
@@ -175,10 +243,78 @@
       ]
     },
     {
+      "name": "ai.adtest/adtest-mcp",
+      "title": "",
+      "description": "AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.",
+      "publicProofScore": 57,
+      "installPath": "package",
+      "packageTransports": [
+        "stdio"
+      ],
+      "hasStdioPackage": true,
+      "hasSecretPackageConfig": true,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-09-01T21:42:48.138341Z",
+      "repo": "menaker/adtest-mcp",
+      "websiteUrl": "https://adtest.ai/",
+      "primaryUrl": "https://adtest.ai/",
+      "topGaps": [
+        "Add a human-readable title",
+        "Add smoke-test or tool-list proof",
+        "Document permissions and safety notes",
+        "Explain STDIO command boundary",
+        "Refresh stale registry metadata"
+      ]
+    },
+    {
+      "name": "ai.a2uicatalog/catalog",
+      "title": "A2UI Atomic Catalog",
+      "description": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
+      "publicProofScore": 63,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-11-10T20:58:08.350187Z",
+      "repo": "a2uicatalog/a2ui",
+      "websiteUrl": "https://a2uicatalog.ai/",
+      "primaryUrl": "https://a2uicatalog.ai/",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "ai.a2uicatalog/docs",
+      "title": "A2UI Atomic Catalog docs",
+      "description": "Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.",
+      "publicProofScore": 63,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-11-10T20:58:08.76538Z",
+      "repo": "a2uicatalog/a2ui",
+      "websiteUrl": "https://a2uicatalog.ai/docs/",
+      "primaryUrl": "https://a2uicatalog.ai/docs/",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
       "name": "agency.goji/goji",
       "title": "",
       "description": "Answers on AEO, SEO, web and brand from GOJI's published material. Melbourne, Australia.",
-      "publicProofScore": 57,
+      "publicProofScore": 63,
       "installPath": "remote",
       "packageTransports": [],
       "hasStdioPackage": false,
@@ -191,77 +327,31 @@
       "topGaps": [
         "Add a human-readable title",
         "Expand the registry description",
-        "Make README proof available",
         "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
+        "Refresh stale registry metadata",
+        "Reference server.json metadata alignment"
       ]
     },
     {
-      "name": "ai.adeu/adeu",
-      "title": "",
-      "description": "Automated DOCX Redlining Engine",
-      "publicProofScore": 57,
-      "installPath": "package",
-      "packageTransports": [
-        "stdio"
-      ],
-      "hasStdioPackage": true,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-05-16T13:54:48.18266Z",
-      "repo": "dealfluence/adeu",
-      "websiteUrl": "",
-      "primaryUrl": "https://github.com/dealfluence/adeu",
-      "topGaps": [
-        "Add a human-readable title",
-        "Expand the registry description",
-        "Make README proof available",
-        "Expose a product or docs website",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "agency.ottobot/business-contact-finder",
-      "title": "Business Contact Finder",
-      "description": "Check how to contact a business website, and whether that contact path actually works.",
-      "publicProofScore": 59,
+      "name": "ai.adaptionlabs/adaption",
+      "title": "Adaption",
+      "description": "Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption.",
+      "publicProofScore": 65,
       "installPath": "remote",
       "packageTransports": [],
       "hasStdioPackage": false,
       "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-09-07T21:23:32.359958Z",
-      "repo": "modelcontextprotocol/registry",
-      "websiteUrl": "",
-      "primaryUrl": "https://github.com/modelcontextprotocol/registry",
+      "hasSecretRemoteHeaders": true,
+      "updatedAt": "2026-12-01T22:00:28.472732Z",
+      "repo": "adaptionlabs/adaption-api-docs",
+      "websiteUrl": "https://docs.adaptionlabs.ai/tools/mcp",
+      "primaryUrl": "https://docs.adaptionlabs.ai/tools/mcp",
       "topGaps": [
-        "Expand the registry description",
-        "Make README proof available",
-        "Expose a product or docs website",
         "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "agency.ottobot/contractor-license-changes",
-      "title": "Contractor Licence Changes",
-      "description": "Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.",
-      "publicProofScore": 59,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-09-07T23:30:00.319394Z",
-      "repo": "modelcontextprotocol/registry",
-      "websiteUrl": "",
-      "primaryUrl": "https://github.com/modelcontextprotocol/registry",
-      "topGaps": [
-        "Expand the registry description",
-        "Make README proof available",
-        "Expose a product or docs website",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
       ]
     },
     {
@@ -342,90 +432,6 @@
       "repo": null,
       "websiteUrl": "https://thebureauoflostcontext.agency",
       "primaryUrl": "https://thebureauoflostcontext.agency",
-      "topGaps": [
-        "Attach a public repository",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "agency.thirdhemisphere/ai-authority-index",
-      "title": "Third Hemisphere AI Authority Index",
-      "description": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
-      "publicProofScore": 65,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": true,
-      "updatedAt": "2026-10-31T04:11:36.857336Z",
-      "repo": null,
-      "websiteUrl": "https://thirdhemisphere.agency/ai-authority-index/data",
-      "primaryUrl": "https://thirdhemisphere.agency/ai-authority-index/data",
-      "topGaps": [
-        "Attach a public repository",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "ai.aard/aard",
-      "title": "Aard",
-      "description": "Official statistics from 170+ publishers, resolved from natural language with provenance.",
-      "publicProofScore": 65,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-09-15T02:38:30.780577Z",
-      "repo": null,
-      "websiteUrl": "https://aard.ai/mcp",
-      "primaryUrl": "https://aard.ai/mcp",
-      "topGaps": [
-        "Attach a public repository",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "ai.aarna/atars-mcp",
-      "title": "aTars MCP",
-      "description": "Crypto market signals, technical indicators, and sentiment analysis for AI agents.",
-      "publicProofScore": 65,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-03-10T11:09:59.15927Z",
-      "repo": null,
-      "websiteUrl": "https://mcp.aarna.ai/mcp",
-      "primaryUrl": "https://mcp.aarna.ai/mcp",
-      "topGaps": [
-        "Attach a public repository",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "ai.adadvisor/mcp-server",
-      "title": "AdAdvisor MCP Server",
-      "description": "Query Meta Ads performance data — accounts, campaigns, ad sets, ads, metrics & settings.",
-      "publicProofScore": 65,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": true,
-      "updatedAt": "2026-02-28T13:09:52.236521Z",
-      "repo": null,
-      "websiteUrl": "https://www.adadvisor.ai/docs/user-guide/getting-started-with-mcp?utm_source=mcp-registry",
-      "primaryUrl": "https://www.adadvisor.ai/docs/user-guide/getting-started-with-mcp?utm_source=mcp-registry",
       "topGaps": [
         "Attach a public repository",
         "Expand the registry description",
