@@ -21,7 +21,7 @@
         "name": "MCP Registry Pulse",
         "url": "https://tateprograms.com/mcp-registry-pulse.html",
         "description": "Aggregate launch-readiness signals from public MCP Registry metadata and linked public GitHub repositories.",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-23",
         "license": "https://opensource.org/license/mit",
         "creator": {
           "@type": "Organization",
@@ -62,7 +62,7 @@
       <div class="shell-pathline">
         <span>tate@programs</span>
         <strong>~/notes/mcp-registry-pulse</strong>
-        <em>2026-12-22</em>
+        <em>2026-12-23</em>
       </div>
 
       <section class="console-hero console-page-hero">
@@ -81,7 +81,7 @@
           <dl class="console-ledger">
             <div>
               <dt>generated</dt>
-              <dd>2026-12-22</dd>
+              <dd>2026-12-23</dd>
             </div>
             <div>
               <dt>registry rows</dt>
@@ -89,7 +89,7 @@
             </div>
             <div>
               <dt>latest servers</dt>
-              <dd>165</dd>
+              <dd>161</dd>
             </div>
           </dl>
         </div>
@@ -98,9 +98,9 @@
           <div class="terminal-topline">pulse run</div>
           <pre><code>$ node scripts/render-mcp-registry-pulse.mjs
 registry entries: 300
-latest servers:   165
-github repos:     39
-readme sampled:   35
+latest servers:   161
+github repos:     37
+readme sampled:   33
 output:           mcp-registry-pulse.html
 data:             mcp-registry-pulse.json</code></pre>
         </aside>
@@ -114,32 +114,32 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">latest servers</p>
-            <strong>165</strong>
+            <strong>161</strong>
             <p>Official registry entries marked latest in the fetched window.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">github repos</p>
-            <strong>39 (24%)</strong>
+            <strong>37 (23%)</strong>
             <p>Listings with a GitHub repository URL attached.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">website visible</p>
-            <strong>154 (93%)</strong>
+            <strong>150 (93%)</strong>
             <p>Website URL visible in registry metadata, GitHub homepage, or README.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">recent movement</p>
-            <strong>102 (62%)</strong>
+            <strong>97 (60%)</strong>
             <p>Latest metadata updated within the last 45 days.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">package path</p>
-            <strong>12 (7%)</strong>
+            <strong>13 (8%)</strong>
             <p>Listings with package install metadata.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">remote path</p>
-            <strong>157 (95%)</strong>
+            <strong>152 (94%)</strong>
             <p>Listings with hosted remote server metadata.</p>
           </article>
         </div>
@@ -153,12 +153,12 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">stdio package path</p>
-            <strong>12 (7%)</strong>
+            <strong>13 (8%)</strong>
             <p>Latest listings whose package metadata uses STDIO transport.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">stdio docs visible</p>
-            <strong>3 / 8</strong>
+            <strong>4 / 9</strong>
             <p>Readable STDIO package READMEs that mention the command or local-process boundary.</p>
           </article>
           <article class="console-card pulse-metric">
@@ -197,65 +197,65 @@ data:             mcp-registry-pulse.json</code></pre>
           <div class="pulse-bar-row">
             <div>
               <strong>Short registry descriptions</strong>
-              <span>55 / 165 - harder to understand quickly</span>
+              <span>58 / 161 - harder to understand quickly</span>
             </div>
             <i class="pulse-width-35"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Missing human-readable title</strong>
-              <span>17 / 165 - namespace carries the listing</span>
+              <span>12 / 161 - namespace carries the listing</span>
             </div>
-            <i class="pulse-width-10"></i>
+            <i class="pulse-width-5"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Remote-only with no package path</strong>
-              <span>153 / 165 - hosted flow must explain trust and auth clearly</span>
+              <span>148 / 161 - hosted flow must explain trust and auth clearly</span>
             </div>
-            <i class="pulse-width-95"></i>
+            <i class="pulse-width-90"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes copyable mcpServers config</strong>
-              <span>20 / 35 - among readable GitHub READMEs</span>
+              <span>18 / 33 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-55"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions install or client command</strong>
-              <span>27 / 35 - among readable GitHub READMEs</span>
+              <span>25 / 33 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-75"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions permissions or safety</strong>
-              <span>31 / 35 - among readable GitHub READMEs</span>
+              <span>29 / 33 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-90"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>STDIO package READMEs explain command boundary</strong>
-              <span>3 / 8 - among readable STDIO package repos</span>
+              <span>4 / 9 - among readable STDIO package repos</span>
             </div>
-            <i class="pulse-width-40"></i>
+            <i class="pulse-width-45"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions server.json</strong>
-              <span>9 / 35 - among readable GitHub READMEs</span>
+              <span>9 / 33 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-25"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes smoke-test language</strong>
-              <span>5 / 35 - among readable GitHub READMEs</span>
+              <span>6 / 33 - among readable GitHub READMEs</span>
             </div>
-            <i class="pulse-width-15"></i>
+            <i class="pulse-width-20"></i>
           </div>
         </div>
       </section>
