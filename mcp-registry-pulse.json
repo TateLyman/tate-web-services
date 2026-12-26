@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
-  "latestServersAnalyzed": 159,
-  "githubReposDetected": 37,
-  "readmesSampled": 34,
+  "latestServersAnalyzed": 161,
+  "githubReposDetected": 38,
+  "readmesSampled": 35,
   "method": [
     "Fetched public MCP Registry entries.",
     "Kept entries marked latest by official registry metadata.",
@@ -13,32 +13,32 @@
     "Reported aggregate launch-readiness signals only."
   ],
   "totals": {
-    "latestTotal": 159,
-    "repos": 37,
-    "readableRepos": 34,
-    "packageCount": 13,
-    "remoteCount": 150,
+    "latestTotal": 161,
+    "repos": 38,
+    "readableRepos": 35,
+    "packageCount": 12,
+    "remoteCount": 152,
     "packageOnly": 9,
-    "remoteOnly": 146,
-    "both": 4,
-    "noInstallPath": 146,
-    "websiteVisible": 148,
+    "remoteOnly": 149,
+    "both": 3,
+    "noInstallPath": 149,
+    "websiteVisible": 150,
     "missingTitle": 12,
-    "shortDescription": 58,
-    "recent45": 92,
+    "shortDescription": 59,
+    "recent45": 93,
     "orgOwned": 23,
-    "issuesEnabled": 34,
+    "issuesEnabled": 35,
     "archived": 0,
-    "mcpServers": 18,
+    "mcpServers": 19,
     "install": 26,
     "serverJson": 9,
-    "safety": 30,
-    "stdioPackageCount": 13,
-    "stdioPackageReadable": 9,
+    "safety": 31,
+    "stdioPackageCount": 12,
+    "stdioPackageReadable": 8,
     "stdioBoundaryDocs": 4,
     "secretPackageConfig": 3,
     "secretRemoteHeaders": 19,
-    "glama": 12,
+    "glama": 13,
     "smoke": 6
   },
   "sampleServers": [
@@ -270,7 +270,7 @@
       "name": "ai.a2uicatalog/catalog",
       "title": "A2UI Atomic Catalog",
       "description": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
-      "publicProofScore": 63,
+      "publicProofScore": 58,
       "installPath": "remote",
       "packageTransports": [],
       "hasStdioPackage": false,
@@ -285,14 +285,14 @@
         "Clarify remote auth and trust boundary",
         "Add smoke-test or tool-list proof",
         "Add copyable mcpServers config",
-        "Reference server.json metadata alignment"
+        "Refresh stale registry metadata"
       ]
     },
     {
       "name": "ai.a2uicatalog/docs",
       "title": "A2UI Atomic Catalog docs",
       "description": "Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.",
-      "publicProofScore": 63,
+      "publicProofScore": 58,
       "installPath": "remote",
       "packageTransports": [],
       "hasStdioPackage": false,
@@ -307,7 +307,7 @@
         "Clarify remote auth and trust boundary",
         "Add smoke-test or tool-list proof",
         "Add copyable mcpServers config",
-        "Reference server.json metadata alignment"
+        "Refresh stale registry metadata"
       ]
     },
     {
@@ -399,6 +399,28 @@
       ]
     },
     {
+      "name": "ac.newscience/pdufa-calendar",
+      "title": "FDA decision dates (PDUFA calendar)",
+      "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-12-26T17:23:35.186059Z",
+      "repo": "founden-bot/pdufa-calendar",
+      "websiteUrl": "https://newscience.ac/pdufa-calendar",
+      "primaryUrl": "https://newscience.ac/pdufa-calendar",
+      "topGaps": [
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
       "name": "aero.events/events",
       "title": "Events.Aero",
       "description": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
@@ -412,27 +434,6 @@
       "repo": null,
       "websiteUrl": "https://events.aero",
       "primaryUrl": "https://events.aero",
-      "topGaps": [
-        "Attach a public repository",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "africa.ugc/ugc",
-      "title": "UGC, the Human Ad Network",
-      "description": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
-      "publicProofScore": 65,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-10-03T16:28:09.054327Z",
-      "repo": null,
-      "websiteUrl": "https://ugc.africa",
-      "primaryUrl": "https://ugc.africa",
       "topGaps": [
         "Attach a public repository",
         "Expand the registry description",

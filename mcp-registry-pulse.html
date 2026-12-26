@@ -21,7 +21,7 @@
         "name": "MCP Registry Pulse",
         "url": "https://tateprograms.com/mcp-registry-pulse.html",
         "description": "Aggregate launch-readiness signals from public MCP Registry metadata and linked public GitHub repositories.",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-26",
         "license": "https://opensource.org/license/mit",
         "creator": {
           "@type": "Organization",
@@ -62,7 +62,7 @@
       <div class="shell-pathline">
         <span>tate@programs</span>
         <strong>~/notes/mcp-registry-pulse</strong>
-        <em>2026-12-25</em>
+        <em>2026-12-26</em>
       </div>
 
       <section class="console-hero console-page-hero">
@@ -81,7 +81,7 @@
           <dl class="console-ledger">
             <div>
               <dt>generated</dt>
-              <dd>2026-12-25</dd>
+              <dd>2026-12-26</dd>
             </div>
             <div>
               <dt>registry rows</dt>
@@ -89,7 +89,7 @@
             </div>
             <div>
               <dt>latest servers</dt>
-              <dd>159</dd>
+              <dd>161</dd>
             </div>
           </dl>
         </div>
@@ -98,9 +98,9 @@
           <div class="terminal-topline">pulse run</div>
           <pre><code>$ node scripts/render-mcp-registry-pulse.mjs
 registry entries: 300
-latest servers:   159
-github repos:     37
-readme sampled:   34
+latest servers:   161
+github repos:     38
+readme sampled:   35
 output:           mcp-registry-pulse.html
 data:             mcp-registry-pulse.json</code></pre>
         </aside>
@@ -114,32 +114,32 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">latest servers</p>
-            <strong>159</strong>
+            <strong>161</strong>
             <p>Official registry entries marked latest in the fetched window.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">github repos</p>
-            <strong>37 (23%)</strong>
+            <strong>38 (24%)</strong>
             <p>Listings with a GitHub repository URL attached.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">website visible</p>
-            <strong>148 (93%)</strong>
+            <strong>150 (93%)</strong>
             <p>Website URL visible in registry metadata, GitHub homepage, or README.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">recent movement</p>
-            <strong>92 (58%)</strong>
+            <strong>93 (58%)</strong>
             <p>Latest metadata updated within the last 45 days.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">package path</p>
-            <strong>13 (8%)</strong>
+            <strong>12 (7%)</strong>
             <p>Listings with package install metadata.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">remote path</p>
-            <strong>150 (94%)</strong>
+            <strong>152 (94%)</strong>
             <p>Listings with hosted remote server metadata.</p>
           </article>
         </div>
@@ -153,12 +153,12 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">stdio package path</p>
-            <strong>13 (8%)</strong>
+            <strong>12 (7%)</strong>
             <p>Latest listings whose package metadata uses STDIO transport.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">stdio docs visible</p>
-            <strong>4 / 9</strong>
+            <strong>4 / 8</strong>
             <p>Readable STDIO package READMEs that mention the command or local-process boundary.</p>
           </article>
           <article class="console-card pulse-metric">
@@ -197,65 +197,65 @@ data:             mcp-registry-pulse.json</code></pre>
           <div class="pulse-bar-row">
             <div>
               <strong>Short registry descriptions</strong>
-              <span>58 / 159 - harder to understand quickly</span>
+              <span>59 / 161 - harder to understand quickly</span>
             </div>
             <i class="pulse-width-35"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Missing human-readable title</strong>
-              <span>12 / 159 - namespace carries the listing</span>
+              <span>12 / 161 - namespace carries the listing</span>
             </div>
-            <i class="pulse-width-10"></i>
+            <i class="pulse-width-5"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Remote-only with no package path</strong>
-              <span>146 / 159 - hosted flow must explain trust and auth clearly</span>
+              <span>149 / 161 - hosted flow must explain trust and auth clearly</span>
             </div>
-            <i class="pulse-width-90"></i>
+            <i class="pulse-width-95"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes copyable mcpServers config</strong>
-              <span>18 / 34 - among readable GitHub READMEs</span>
+              <span>19 / 35 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-55"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions install or client command</strong>
-              <span>26 / 34 - among readable GitHub READMEs</span>
+              <span>26 / 35 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-75"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions permissions or safety</strong>
-              <span>30 / 34 - among readable GitHub READMEs</span>
+              <span>31 / 35 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-90"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>STDIO package READMEs explain command boundary</strong>
-              <span>4 / 9 - among readable STDIO package repos</span>
+              <span>4 / 8 - among readable STDIO package repos</span>
             </div>
-            <i class="pulse-width-45"></i>
+            <i class="pulse-width-50"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions server.json</strong>
-              <span>9 / 34 - among readable GitHub READMEs</span>
+              <span>9 / 35 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-25"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes smoke-test language</strong>
-              <span>6 / 34 - among readable GitHub READMEs</span>
+              <span>6 / 35 - among readable GitHub READMEs</span>
             </div>
-            <i class="pulse-width-20"></i>
+            <i class="pulse-width-15"></i>
           </div>
         </div>
       </section>
@@ -400,8 +400,8 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.a2uicatalog/catalog a2ui atomic catalog 500+ typed ui atoms an agent composes into real rendered interfaces. free, no api key. a2uicatalog/a2ui remote expand the registry description clarify remote auth and trust boundary add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
-            <p class="card-command">score 63/100 · remote</p>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.a2uicatalog/catalog a2ui atomic catalog 500+ typed ui atoms an agent composes into real rendered interfaces. free, no api key. a2uicatalog/a2ui remote expand the registry description clarify remote auth and trust boundary add smoke-test or tool-list proof add copyable mcpservers config refresh stale registry metadata reference server.json metadata alignment">
+            <p class="card-command">score 58/100 · remote</p>
             <h3>A2UI Atomic Catalog</h3>
             <p>500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.</p>
             <ul>
@@ -413,8 +413,8 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.a2uicatalog/docs a2ui atomic catalog docs search the a2ui atomic catalog's own docs: auth, versioning, pricing, api surface. a2uicatalog/a2ui remote expand the registry description clarify remote auth and trust boundary add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
-            <p class="card-command">score 63/100 · remote</p>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.a2uicatalog/docs a2ui atomic catalog docs search the a2ui atomic catalog's own docs: auth, versioning, pricing, api surface. a2uicatalog/a2ui remote expand the registry description clarify remote auth and trust boundary add smoke-test or tool-list proof add copyable mcpservers config refresh stale registry metadata reference server.json metadata alignment">
+            <p class="card-command">score 58/100 · remote</p>
             <h3>A2UI Atomic Catalog docs</h3>
             <p>Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.</p>
             <ul>
@@ -478,6 +478,19 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/pdufa-calendar fda decision dates (pdufa calendar) when the fda decides on each drug (pdufa dates), with the company's own sentence and source. founden-bot/pdufa-calendar remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
+            <p class="card-command">score 65/100 · remote</p>
+            <h3>FDA decision dates (PDUFA calendar)</h3>
+            <p>When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.</p>
+            <ul>
+              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Add copyable mcpServers config</li>
+            </ul>
+            <div class="pulse-sample-links">
+              <a href="https://newscience.ac/pdufa-calendar" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/founden-bot/pdufa-calendar" target="_blank" rel="noreferrer">repo</a>
+              <a href="mcp-registry-audit.html">audit template</a>
+            </div>
+          </article>
 <article class="console-card pulse-sample-card" data-pulse-card data-search="aero.events/events events.aero find aviation events: airshows, fly-ins, workshops and club meets. public and read-only. remote attach a public repository expand the registry description clarify remote auth and trust boundary refresh stale registry metadata">
             <p class="card-command">score 65/100 · remote</p>
             <h3>Events.Aero</h3>
@@ -487,18 +500,6 @@ data:             mcp-registry-pulse.json</code></pre>
             </ul>
             <div class="pulse-sample-links">
               <a href="https://events.aero" target="_blank" rel="noreferrer">source</a>
-              <a href="mcp-registry-audit.html">audit template</a>
-            </div>
-          </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="africa.ugc/ugc ugc, the human ad network the human ad network. campaigns, clipping, and clip studio from chat. remote attach a public repository expand the registry description clarify remote auth and trust boundary refresh stale registry metadata">
-            <p class="card-command">score 65/100 · remote</p>
-            <h3>UGC, the Human Ad Network</h3>
-            <p>The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.</p>
-            <ul>
-              <li>Attach a public repository</li><li>Expand the registry description</li><li>Clarify remote auth and trust boundary</li><li>Refresh stale registry metadata</li>
-            </ul>
-            <div class="pulse-sample-links">
-              <a href="https://ugc.africa" target="_blank" rel="noreferrer">source</a>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
