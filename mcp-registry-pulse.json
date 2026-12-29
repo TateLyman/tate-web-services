@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
-  "latestServersAnalyzed": 166,
-  "githubReposDetected": 49,
-  "readmesSampled": 46,
+  "latestServersAnalyzed": 163,
+  "githubReposDetected": 47,
+  "readmesSampled": 44,
   "method": [
     "Fetched public MCP Registry entries.",
     "Kept entries marked latest by official registry metadata.",
@@ -13,33 +13,33 @@
     "Reported aggregate launch-readiness signals only."
   ],
   "totals": {
-    "latestTotal": 166,
-    "repos": 49,
-    "readableRepos": 46,
-    "packageCount": 9,
-    "remoteCount": 159,
-    "packageOnly": 7,
-    "remoteOnly": 157,
+    "latestTotal": 163,
+    "repos": 47,
+    "readableRepos": 44,
+    "packageCount": 8,
+    "remoteCount": 157,
+    "packageOnly": 6,
+    "remoteOnly": 155,
     "both": 2,
-    "noInstallPath": 157,
-    "websiteVisible": 156,
-    "missingTitle": 12,
-    "shortDescription": 56,
-    "recent45": 105,
+    "noInstallPath": 155,
+    "websiteVisible": 153,
+    "missingTitle": 9,
+    "shortDescription": 52,
+    "recent45": 106,
     "orgOwned": 21,
-    "issuesEnabled": 46,
+    "issuesEnabled": 44,
     "archived": 0,
-    "mcpServers": 19,
-    "install": 25,
+    "mcpServers": 18,
+    "install": 24,
     "serverJson": 9,
     "safety": 39,
-    "stdioPackageCount": 9,
-    "stdioPackageReadable": 7,
+    "stdioPackageCount": 8,
+    "stdioPackageReadable": 6,
     "stdioBoundaryDocs": 3,
-    "secretPackageConfig": 2,
-    "secretRemoteHeaders": 17,
+    "secretPackageConfig": 1,
+    "secretRemoteHeaders": 16,
     "glama": 13,
-    "smoke": 5
+    "smoke": 7
   },
   "sampleServers": [
     {
@@ -177,50 +177,6 @@
       ]
     },
     {
-      "name": "ai.adramp/google-ads",
-      "title": "",
-      "description": "Google Ads MCP server — manage campaigns, keywords, and metrics.",
-      "publicProofScore": 55,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-03-20T11:16:36.853329Z",
-      "repo": null,
-      "websiteUrl": "https://adramp.ai",
-      "primaryUrl": "https://adramp.ai",
-      "topGaps": [
-        "Attach a public repository",
-        "Add a human-readable title",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
-      "name": "ai.adside/adside",
-      "title": "",
-      "description": "AI agents that manage paid ads on Meta, LinkedIn, and Google Ads from any MCP client.",
-      "publicProofScore": 55,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": true,
-      "updatedAt": "2026-07-16T19:48:48.148514Z",
-      "repo": null,
-      "websiteUrl": "https://www.adside.ai",
-      "primaryUrl": "https://www.adside.ai",
-      "topGaps": [
-        "Attach a public repository",
-        "Add a human-readable title",
-        "Expand the registry description",
-        "Clarify remote auth and trust boundary",
-        "Refresh stale registry metadata"
-      ]
-    },
-    {
       "name": "ae.datadubai/dubai-real-estate",
       "title": "Data Dubai — Dubai real estate statistics",
       "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
@@ -265,28 +221,6 @@
       ]
     },
     {
-      "name": "ac.newscience/drugs-in-development",
-      "title": "Drugs in development by disease",
-      "description": "Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.",
-      "publicProofScore": 57,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-12-28T02:55:50.744907Z",
-      "repo": "founden-bot/drugs-in-development",
-      "websiteUrl": "https://newscience.ac/drugs-in-development",
-      "primaryUrl": "https://newscience.ac/drugs-in-development",
-      "topGaps": [
-        "Clarify remote auth and trust boundary",
-        "Add install or client command",
-        "Add smoke-test or tool-list proof",
-        "Document permissions and safety notes",
-        "Add copyable mcpServers config"
-      ]
-    },
-    {
       "name": "ac.newscience/trial-delays",
       "title": "Clinical trial delays by company",
       "description": "Is a drug trial late, and does the company keep its dates? Phase 2 and 3 trials, by name or month.",
@@ -306,30 +240,6 @@
         "Add smoke-test or tool-list proof",
         "Document permissions and safety notes",
         "Add copyable mcpServers config"
-      ]
-    },
-    {
-      "name": "ai.adtest/adtest-mcp",
-      "title": "",
-      "description": "AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.",
-      "publicProofScore": 57,
-      "installPath": "package",
-      "packageTransports": [
-        "stdio"
-      ],
-      "hasStdioPackage": true,
-      "hasSecretPackageConfig": true,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-09-01T21:42:48.138341Z",
-      "repo": "menaker/adtest-mcp",
-      "websiteUrl": "https://adtest.ai/",
-      "primaryUrl": "https://adtest.ai/",
-      "topGaps": [
-        "Add a human-readable title",
-        "Add smoke-test or tool-list proof",
-        "Document permissions and safety notes",
-        "Explain STDIO command boundary",
-        "Refresh stale registry metadata"
       ]
     },
     {
@@ -434,6 +344,94 @@
       "repo": "adaptionlabs/adaption-api-docs",
       "websiteUrl": "https://docs.adaptionlabs.ai/tools/mcp",
       "primaryUrl": "https://docs.adaptionlabs.ai/tools/mcp",
+      "topGaps": [
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "academy.apexai/apex-ai-academy",
+      "title": "Apex AI Academy",
+      "description": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": true,
+      "updatedAt": "2026-10-17T03:25:05.205722Z",
+      "repo": "ApexAI-Academy/sample-agents",
+      "websiteUrl": "https://apexai.academy/developers/",
+      "primaryUrl": "https://apexai.academy/developers/",
+      "topGaps": [
+        "Expand the registry description",
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Refresh stale registry metadata",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "ac.newscience/biotech-acquisitions-2026",
+      "title": "Biotech acquisitions of 2026",
+      "description": "Who bought which drug company in 2026, for how much and how far its drug was (biotech M&A).",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-12-27T16:33:40.215703Z",
+      "repo": "founden-bot/biotech-acquisitions-2026",
+      "websiteUrl": "https://newscience.ac/biotech-acquisitions-2026",
+      "primaryUrl": "https://newscience.ac/biotech-acquisitions-2026",
+      "topGaps": [
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "ac.newscience/biotech-catalyst-calendar",
+      "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+      "description": "2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-12-27T08:05:54.788232Z",
+      "repo": "founden-bot/expected-trial-results-2027",
+      "websiteUrl": "https://newscience.ac/biotech-catalyst-calendar",
+      "primaryUrl": "https://newscience.ac/biotech-catalyst-calendar",
+      "topGaps": [
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "ac.newscience/biotech-licensing-deals-2026",
+      "title": "Drug licensing deals of 2026",
+      "description": "Who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million).",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-12-28T09:08:02.270065Z",
+      "repo": "founden-bot/biotech-licensing-deals-2026",
+      "websiteUrl": "https://newscience.ac/biotech-licensing-deals-2026",
+      "primaryUrl": "https://newscience.ac/biotech-licensing-deals-2026",
       "topGaps": [
         "Clarify remote auth and trust boundary",
         "Add install or client command",

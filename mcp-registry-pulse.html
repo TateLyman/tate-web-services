@@ -21,7 +21,7 @@
         "name": "MCP Registry Pulse",
         "url": "https://tateprograms.com/mcp-registry-pulse.html",
         "description": "Aggregate launch-readiness signals from public MCP Registry metadata and linked public GitHub repositories.",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-29",
         "license": "https://opensource.org/license/mit",
         "creator": {
           "@type": "Organization",
@@ -62,7 +62,7 @@
       <div class="shell-pathline">
         <span>tate@programs</span>
         <strong>~/notes/mcp-registry-pulse</strong>
-        <em>2026-12-28</em>
+        <em>2026-12-29</em>
       </div>
 
       <section class="console-hero console-page-hero">
@@ -81,7 +81,7 @@
           <dl class="console-ledger">
             <div>
               <dt>generated</dt>
-              <dd>2026-12-28</dd>
+              <dd>2026-12-29</dd>
             </div>
             <div>
               <dt>registry rows</dt>
@@ -89,7 +89,7 @@
             </div>
             <div>
               <dt>latest servers</dt>
-              <dd>166</dd>
+              <dd>163</dd>
             </div>
           </dl>
         </div>
@@ -98,9 +98,9 @@
           <div class="terminal-topline">pulse run</div>
           <pre><code>$ node scripts/render-mcp-registry-pulse.mjs
 registry entries: 300
-latest servers:   166
-github repos:     49
-readme sampled:   46
+latest servers:   163
+github repos:     47
+readme sampled:   44
 output:           mcp-registry-pulse.html
 data:             mcp-registry-pulse.json</code></pre>
         </aside>
@@ -114,32 +114,32 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">latest servers</p>
-            <strong>166</strong>
+            <strong>163</strong>
             <p>Official registry entries marked latest in the fetched window.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">github repos</p>
-            <strong>49 (30%)</strong>
+            <strong>47 (29%)</strong>
             <p>Listings with a GitHub repository URL attached.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">website visible</p>
-            <strong>156 (94%)</strong>
+            <strong>153 (94%)</strong>
             <p>Website URL visible in registry metadata, GitHub homepage, or README.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">recent movement</p>
-            <strong>105 (63%)</strong>
+            <strong>106 (65%)</strong>
             <p>Latest metadata updated within the last 45 days.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">package path</p>
-            <strong>9 (5%)</strong>
+            <strong>8 (5%)</strong>
             <p>Listings with package install metadata.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">remote path</p>
-            <strong>159 (96%)</strong>
+            <strong>157 (96%)</strong>
             <p>Listings with hosted remote server metadata.</p>
           </article>
         </div>
@@ -153,22 +153,22 @@ data:             mcp-registry-pulse.json</code></pre>
         <div class="console-card-grid">
           <article class="console-card pulse-metric">
             <p class="card-command">stdio package path</p>
-            <strong>9 (5%)</strong>
+            <strong>8 (5%)</strong>
             <p>Latest listings whose package metadata uses STDIO transport.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">stdio docs visible</p>
-            <strong>3 / 7</strong>
+            <strong>3 / 6</strong>
             <p>Readable STDIO package READMEs that mention the command or local-process boundary.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">package secrets</p>
-            <strong>2 (1%)</strong>
+            <strong>1 (1%)</strong>
             <p>Listings whose package metadata declares secret environment variables.</p>
           </article>
           <article class="console-card pulse-metric">
             <p class="card-command">remote secret headers</p>
-            <strong>17 (10%)</strong>
+            <strong>16 (10%)</strong>
             <p>Listings whose remote metadata declares secret request headers.</p>
           </article>
         </div>
@@ -197,65 +197,65 @@ data:             mcp-registry-pulse.json</code></pre>
           <div class="pulse-bar-row">
             <div>
               <strong>Short registry descriptions</strong>
-              <span>56 / 166 - harder to understand quickly</span>
+              <span>52 / 163 - harder to understand quickly</span>
             </div>
-            <i class="pulse-width-35"></i>
+            <i class="pulse-width-30"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Missing human-readable title</strong>
-              <span>12 / 166 - namespace carries the listing</span>
+              <span>9 / 163 - namespace carries the listing</span>
             </div>
             <i class="pulse-width-5"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>Remote-only with no package path</strong>
-              <span>157 / 166 - hosted flow must explain trust and auth clearly</span>
+              <span>155 / 163 - hosted flow must explain trust and auth clearly</span>
             </div>
             <i class="pulse-width-95"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes copyable mcpServers config</strong>
-              <span>19 / 46 - among readable GitHub READMEs</span>
+              <span>18 / 44 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-40"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions install or client command</strong>
-              <span>25 / 46 - among readable GitHub READMEs</span>
+              <span>24 / 44 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-55"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions permissions or safety</strong>
-              <span>39 / 46 - among readable GitHub READMEs</span>
+              <span>39 / 44 - among readable GitHub READMEs</span>
             </div>
-            <i class="pulse-width-85"></i>
+            <i class="pulse-width-90"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>STDIO package READMEs explain command boundary</strong>
-              <span>3 / 7 - among readable STDIO package repos</span>
+              <span>3 / 6 - among readable STDIO package repos</span>
             </div>
-            <i class="pulse-width-45"></i>
+            <i class="pulse-width-50"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README mentions server.json</strong>
-              <span>9 / 46 - among readable GitHub READMEs</span>
+              <span>9 / 44 - among readable GitHub READMEs</span>
             </div>
             <i class="pulse-width-20"></i>
           </div>
           <div class="pulse-bar-row">
             <div>
               <strong>README includes smoke-test language</strong>
-              <span>5 / 46 - among readable GitHub READMEs</span>
+              <span>7 / 44 - among readable GitHub READMEs</span>
             </div>
-            <i class="pulse-width-10"></i>
+            <i class="pulse-width-15"></i>
           </div>
         </div>
       </section>
@@ -350,30 +350,6 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.adramp/google-ads google ads mcp server — manage campaigns, keywords, and metrics. remote attach a public repository add a human-readable title expand the registry description clarify remote auth and trust boundary refresh stale registry metadata">
-            <p class="card-command">score 55/100 · remote</p>
-            <h3>ai.adramp/google-ads</h3>
-            <p>Google Ads MCP server — manage campaigns, keywords, and metrics.</p>
-            <ul>
-              <li>Attach a public repository</li><li>Add a human-readable title</li><li>Expand the registry description</li><li>Clarify remote auth and trust boundary</li>
-            </ul>
-            <div class="pulse-sample-links">
-              <a href="https://adramp.ai" target="_blank" rel="noreferrer">source</a>
-              <a href="mcp-registry-audit.html">audit template</a>
-            </div>
-          </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.adside/adside ai agents that manage paid ads on meta, linkedin, and google ads from any mcp client. remote secrets credentials tokens headers attach a public repository add a human-readable title expand the registry description clarify remote auth and trust boundary refresh stale registry metadata">
-            <p class="card-command">score 55/100 · remote</p>
-            <h3>ai.adside/adside</h3>
-            <p>AI agents that manage paid ads on Meta, LinkedIn, and Google Ads from any MCP client.</p>
-            <ul>
-              <li>Attach a public repository</li><li>Add a human-readable title</li><li>Expand the registry description</li><li>Clarify remote auth and trust boundary</li>
-            </ul>
-            <div class="pulse-sample-links">
-              <a href="https://www.adside.ai" target="_blank" rel="noreferrer">source</a>
-              <a href="mcp-registry-audit.html">audit template</a>
-            </div>
-          </article>
 <article class="console-card pulse-sample-card" data-pulse-card data-search="ae.datadubai/dubai-real-estate data dubai — dubai real estate statistics dubai property prices, aed/sqft, sales, rents, yields and projects from dld registered transactions. datadubai/dubai-real-estate-dld remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof document permissions and safety notes add copyable mcpservers config reference server.json metadata alignment">
             <p class="card-command">score 57/100 · remote</p>
             <h3>Data Dubai — Dubai real estate statistics</h3>
@@ -400,19 +376,6 @@ data:             mcp-registry-pulse.json</code></pre>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/drugs-in-development drugs in development by disease every drug a company tests in people now, by disease: phase, company, trial numbers, what is next. founden-bot/drugs-in-development remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof document permissions and safety notes add copyable mcpservers config reference server.json metadata alignment">
-            <p class="card-command">score 57/100 · remote</p>
-            <h3>Drugs in development by disease</h3>
-            <p>Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.</p>
-            <ul>
-              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Document permissions and safety notes</li>
-            </ul>
-            <div class="pulse-sample-links">
-              <a href="https://newscience.ac/drugs-in-development" target="_blank" rel="noreferrer">source</a>
-              <a href="https://github.com/founden-bot/drugs-in-development" target="_blank" rel="noreferrer">repo</a>
-              <a href="mcp-registry-audit.html">audit template</a>
-            </div>
-          </article>
 <article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/trial-delays clinical trial delays by company is a drug trial late, and does the company keep its dates? phase 2 and 3 trials, by name or month. founden-bot/clinical-trial-delays remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof document permissions and safety notes add copyable mcpservers config reference server.json metadata alignment">
             <p class="card-command">score 57/100 · remote</p>
             <h3>Clinical trial delays by company</h3>
@@ -423,19 +386,6 @@ data:             mcp-registry-pulse.json</code></pre>
             <div class="pulse-sample-links">
               <a href="https://newscience.ac/trial-delays" target="_blank" rel="noreferrer">source</a>
               <a href="https://github.com/founden-bot/clinical-trial-delays" target="_blank" rel="noreferrer">repo</a>
-              <a href="mcp-registry-audit.html">audit template</a>
-            </div>
-          </article>
-<article class="console-card pulse-sample-card" data-pulse-card data-search="ai.adtest/adtest-mcp ai-only ad scoring for claude: score image, video or text ads on 13 dimensions before you spend. menaker/adtest-mcp package stdio stdio command boundary local process secrets credentials tokens headers add a human-readable title add smoke-test or tool-list proof document permissions and safety notes explain stdio command boundary refresh stale registry metadata reference server.json metadata alignment">
-            <p class="card-command">score 57/100 · package · stdio</p>
-            <h3>ai.adtest/adtest-mcp</h3>
-            <p>AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.</p>
-            <ul>
-              <li>Add a human-readable title</li><li>Add smoke-test or tool-list proof</li><li>Document permissions and safety notes</li><li>Explain STDIO command boundary</li>
-            </ul>
-            <div class="pulse-sample-links">
-              <a href="https://adtest.ai/" target="_blank" rel="noreferrer">source</a>
-              <a href="https://github.com/menaker/adtest-mcp" target="_blank" rel="noreferrer">repo</a>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
@@ -501,6 +451,58 @@ data:             mcp-registry-pulse.json</code></pre>
             <div class="pulse-sample-links">
               <a href="https://docs.adaptionlabs.ai/tools/mcp" target="_blank" rel="noreferrer">source</a>
               <a href="https://github.com/adaptionlabs/adaption-api-docs" target="_blank" rel="noreferrer">repo</a>
+              <a href="mcp-registry-audit.html">audit template</a>
+            </div>
+          </article>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="academy.apexai/apex-ai-academy apex ai academy co-learn with your agent: fact-checked ai lessons with human and agent views. apexai-academy/sample-agents remote secrets credentials tokens headers expand the registry description clarify remote auth and trust boundary add install or client command refresh stale registry metadata reference server.json metadata alignment">
+            <p class="card-command">score 65/100 · remote</p>
+            <h3>Apex AI Academy</h3>
+            <p>Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.</p>
+            <ul>
+              <li>Expand the registry description</li><li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Refresh stale registry metadata</li>
+            </ul>
+            <div class="pulse-sample-links">
+              <a href="https://apexai.academy/developers/" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/ApexAI-Academy/sample-agents" target="_blank" rel="noreferrer">repo</a>
+              <a href="mcp-registry-audit.html">audit template</a>
+            </div>
+          </article>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/biotech-acquisitions-2026 biotech acquisitions of 2026 who bought which drug company in 2026, for how much and how far its drug was (biotech m&amp;a). founden-bot/biotech-acquisitions-2026 remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
+            <p class="card-command">score 65/100 · remote</p>
+            <h3>Biotech acquisitions of 2026</h3>
+            <p>Who bought which drug company in 2026, for how much and how far its drug was (biotech M&amp;A).</p>
+            <ul>
+              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Add copyable mcpServers config</li>
+            </ul>
+            <div class="pulse-sample-links">
+              <a href="https://newscience.ac/biotech-acquisitions-2026" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/founden-bot/biotech-acquisitions-2026" target="_blank" rel="noreferrer">repo</a>
+              <a href="mcp-registry-audit.html">audit template</a>
+            </div>
+          </article>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/biotech-catalyst-calendar biotech catalyst calendar 2027 &amp; jpm healthcare 2027 biotech catalysts: jpm healthcare talks, expected trial results and fda decision dates. founden-bot/expected-trial-results-2027 remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
+            <p class="card-command">score 65/100 · remote</p>
+            <h3>Biotech Catalyst Calendar 2027 &amp; JPM Healthcare</h3>
+            <p>2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates.</p>
+            <ul>
+              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Add copyable mcpServers config</li>
+            </ul>
+            <div class="pulse-sample-links">
+              <a href="https://newscience.ac/biotech-catalyst-calendar" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/founden-bot/expected-trial-results-2027" target="_blank" rel="noreferrer">repo</a>
+              <a href="mcp-registry-audit.html">audit template</a>
+            </div>
+          </article>
+<article class="console-card pulse-sample-card" data-pulse-card data-search="ac.newscience/biotech-licensing-deals-2026 drug licensing deals of 2026 who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million). founden-bot/biotech-licensing-deals-2026 remote clarify remote auth and trust boundary add install or client command add smoke-test or tool-list proof add copyable mcpservers config reference server.json metadata alignment">
+            <p class="card-command">score 65/100 · remote</p>
+            <h3>Drug licensing deals of 2026</h3>
+            <p>Who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million).</p>
+            <ul>
+              <li>Clarify remote auth and trust boundary</li><li>Add install or client command</li><li>Add smoke-test or tool-list proof</li><li>Add copyable mcpServers config</li>
+            </ul>
+            <div class="pulse-sample-links">
+              <a href="https://newscience.ac/biotech-licensing-deals-2026" target="_blank" rel="noreferrer">source</a>
+              <a href="https://github.com/founden-bot/biotech-licensing-deals-2026" target="_blank" rel="noreferrer">repo</a>
               <a href="mcp-registry-audit.html">audit template</a>
             </div>
           </article>
