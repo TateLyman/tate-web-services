@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-31",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
-  "latestServersAnalyzed": 163,
+  "latestServersAnalyzed": 164,
   "githubReposDetected": 47,
   "readmesSampled": 44,
   "method": [
@@ -13,24 +13,24 @@
     "Reported aggregate launch-readiness signals only."
   ],
   "totals": {
-    "latestTotal": 163,
+    "latestTotal": 164,
     "repos": 47,
     "readableRepos": 44,
     "packageCount": 8,
-    "remoteCount": 157,
+    "remoteCount": 158,
     "packageOnly": 6,
-    "remoteOnly": 155,
+    "remoteOnly": 156,
     "both": 2,
-    "noInstallPath": 155,
+    "noInstallPath": 156,
     "websiteVisible": 153,
     "missingTitle": 9,
-    "shortDescription": 52,
-    "recent45": 106,
+    "shortDescription": 54,
+    "recent45": 108,
     "orgOwned": 21,
     "issuesEnabled": 44,
     "archived": 0,
-    "mcpServers": 18,
-    "install": 24,
+    "mcpServers": 16,
+    "install": 23,
     "serverJson": 9,
     "safety": 39,
     "stdioPackageCount": 8,
@@ -38,8 +38,8 @@
     "stdioBoundaryDocs": 3,
     "secretPackageConfig": 1,
     "secretRemoteHeaders": 16,
-    "glama": 13,
-    "smoke": 7
+    "glama": 12,
+    "smoke": 6
   },
   "sampleServers": [
     {
