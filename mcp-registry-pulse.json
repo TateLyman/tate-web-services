@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "source": "https://registry.modelcontextprotocol.io/v0.1/servers",
   "fetchedEntries": 300,
   "latestServersAnalyzed": 164,
-  "githubReposDetected": 47,
+  "githubReposDetected": 46,
   "readmesSampled": 44,
   "method": [
     "Fetched public MCP Registry entries.",
@@ -14,7 +14,7 @@
   ],
   "totals": {
     "latestTotal": 164,
-    "repos": 47,
+    "repos": 46,
     "readableRepos": 44,
     "packageCount": 8,
     "remoteCount": 158,
@@ -22,10 +22,10 @@
     "remoteOnly": 156,
     "both": 2,
     "noInstallPath": 156,
-    "websiteVisible": 153,
-    "missingTitle": 9,
-    "shortDescription": 54,
-    "recent45": 108,
+    "websiteVisible": 154,
+    "missingTitle": 8,
+    "shortDescription": 53,
+    "recent45": 109,
     "orgOwned": 21,
     "issuesEnabled": 44,
     "archived": 0,
@@ -62,28 +62,6 @@
         "Clarify remote auth and trust boundary",
         "Add install or client command",
         "Add copyable mcpServers config"
-      ]
-    },
-    {
-      "name": "ai.adoraads/beauty",
-      "title": "",
-      "description": "AI-native beauty ads, sponsored product discovery, and brand recommendations.",
-      "publicProofScore": 49,
-      "installPath": "remote",
-      "packageTransports": [],
-      "hasStdioPackage": false,
-      "hasSecretPackageConfig": false,
-      "hasSecretRemoteHeaders": false,
-      "updatedAt": "2026-08-08T17:50:25.566057Z",
-      "repo": "DIGIBIZ360-COM/adoraads",
-      "websiteUrl": "",
-      "primaryUrl": "https://github.com/DIGIBIZ360-COM/adoraads",
-      "topGaps": [
-        "Add a human-readable title",
-        "Expand the registry description",
-        "Make README proof available",
-        "Expose a product or docs website",
-        "Clarify remote auth and trust boundary"
       ]
     },
     {
@@ -432,6 +410,28 @@
       "repo": "founden-bot/biotech-licensing-deals-2026",
       "websiteUrl": "https://newscience.ac/biotech-licensing-deals-2026",
       "primaryUrl": "https://newscience.ac/biotech-licensing-deals-2026",
+      "topGaps": [
+        "Clarify remote auth and trust boundary",
+        "Add install or client command",
+        "Add smoke-test or tool-list proof",
+        "Add copyable mcpServers config",
+        "Reference server.json metadata alignment"
+      ]
+    },
+    {
+      "name": "ac.newscience/clinical-trial-failures-2026",
+      "title": "Clinical trial failures of 2026",
+      "description": "Drug trials that missed their main goal in 2026, in the company's own words, and what comes next.",
+      "publicProofScore": 65,
+      "installPath": "remote",
+      "packageTransports": [],
+      "hasStdioPackage": false,
+      "hasSecretPackageConfig": false,
+      "hasSecretRemoteHeaders": false,
+      "updatedAt": "2026-12-27T21:50:43.827217Z",
+      "repo": "founden-bot/clinical-trial-failures-2026",
+      "websiteUrl": "https://newscience.ac/failed-clinical-trials-2026",
+      "primaryUrl": "https://newscience.ac/failed-clinical-trials-2026",
       "topGaps": [
         "Clarify remote auth and trust boundary",
         "Add install or client command",
